@@ -1,0 +1,33 @@
+FIRE 3326: Fire Ecology — Self-Contained Web Package for Canvas iFrame
+======================================================================
+
+This ZIP archive contains a complete, static HTML/CSS/JS web application
+with all course images bundled locally in ./assets/ using relative paths.
+No backend server, API key, or SCORM runtime is required.
+
+1. HOST THE UNZIPPED FOLDER
+   Upload all extracted files (index.html and the assets/ folder) to any
+   static HTTPS web host, such as:
+   - University web server / institutional hosting
+   - GitHub Pages, Netlify, Cloudflare Pages, or AWS S3
+
+2. EMBED INTO A CANVAS PAGE VIA IFRAME
+   In Canvas:
+   - Open your course -> Pages -> + Page (or Edit an existing page)
+   - Click the HTML Editor toggle (</>) at the bottom-right of the editor
+   - Paste the iframe snippet below, replacing YOUR_HOSTED_URL with the
+     HTTPS URL to your uploaded index.html:
+
+   <div style="width: 100%; max-width: 1200px; margin: 0 auto;">
+     <iframe
+       src="YOUR_HOSTED_URL/index.html"
+       title="FIRE 3326: Fire Ecology Interactive Learning Module"
+       width="100%"
+       height="900"
+       style="border: 1px solid #d9d9d9; border-radius: 8px; min-height: 800px;"
+       allow="fullscreen"
+       loading="lazy"
+     ></iframe>
+   </div>
+
+   - Click Save & Publish.
